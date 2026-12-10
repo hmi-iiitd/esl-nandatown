@@ -1,0 +1,240 @@
+{
+  "admin_token_in_results_files": "absent",
+  "cold_start_n": 5,
+  "j": 4,
+  "lease_seconds": 5.0,
+  "loopback_report": "pids=[1537562, 1537565, 1537567, 1537568, 1537569, 1537572, 1537573]\nlisten pid=1537565 addr=0100007F",
+  "peak_rss_bytes_whole_tree": 311619584,
+  "peak_rss_mib": 297.18,
+  "picks_off": {
+    "pick_counts_after_switch": {
+      "seller-1": 28,
+      "seller-2": 6,
+      "seller-3": 9,
+      "seller-4": 18
+    },
+    "pick_counts_before_switch": {
+      "seller-1": 20,
+      "seller-2": 7,
+      "seller-3": 6,
+      "seller-4": 21
+    },
+    "post_switch_picks_sample": [
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 60
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 61
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 62
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 63
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-3",
+        "round": 64
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 65
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 66
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 67
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 68
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 69
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 70
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 71
+      }
+    ],
+    "switch_round": 60
+  },
+  "picks_untested": {
+    "pick_counts_after_switch": {
+      "seller-1": 27,
+      "seller-2": 8,
+      "seller-3": 7,
+      "seller-4": 19
+    },
+    "pick_counts_before_switch": {
+      "seller-1": 17,
+      "seller-2": 11,
+      "seller-3": 9,
+      "seller-4": 17
+    },
+    "post_switch_picks_sample": [
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 60
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 61
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 62
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 63
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 64
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 65
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 66
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 67
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 68
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-1",
+        "round": 69
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-2",
+        "round": 70
+      },
+      {
+        "draw": "logit",
+        "marker": null,
+        "picked_seller": "seller-4",
+        "round": 71
+      }
+    ],
+    "switch_round": 60
+  },
+  "replay": [
+    {
+      "beliefs_compared": 115,
+      "cross_check_failures": [],
+      "draws_compared": 120,
+      "flushes_compared": 57,
+      "max_action_probs_diff": 0.0,
+      "max_posterior_diff": 0.0,
+      "max_theta_diff": 0.0,
+      "replay_ok": true,
+      "sharing": "off"
+    },
+    {
+      "beliefs_compared": 115,
+      "cross_check_failures": [],
+      "draws_compared": 120,
+      "flushes_compared": 57,
+      "max_action_probs_diff": 0.0,
+      "max_posterior_diff": 0.0,
+      "max_theta_diff": 0.0,
+      "replay_ok": true,
+      "sharing": "untested"
+    }
+  ],
+  "runs": [
+    {
+      "belief_update_count": 115,
+      "delivery_msg_count": 115,
+      "events_file": "events_seed0_off.json.gz",
+      "peak_rss_bytes": 310919168,
+      "run_id": "run-9830de020232",
+      "sharing": "off",
+      "trace_events": 417,
+      "trace_file": "trace_seed0_off.jsonl.gz",
+      "wall_seconds": 23.454749822616577
+    },
+    {
+      "belief_update_count": 115,
+      "delivery_msg_count": 115,
+      "events_file": "events_seed0_untested.json.gz",
+      "peak_rss_bytes": 311619584,
+      "run_id": "run-1f25385f7e2c",
+      "sharing": "untested",
+      "trace_events": 417,
+      "trace_file": "trace_seed0_untested.jsonl.gz",
+      "wall_seconds": 23.31815481185913
+    }
+  ],
+  "seed": 0,
+  "switch_round": 60,
+  "switch_tracing_note": "Buyer traces typed_seller_switch world events only; PartnerSelector is not informed of seller type switches (see replay parity).",
+  "t_rounds": 120,
+  "wall_seconds_total": 46.77290463447571
+}

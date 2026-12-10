@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+  <style>
+    .bar { fill: #1f77b4; }
+    .neg { fill: #d62728; }
+    .axis { stroke: #333; stroke-width: 1; }
+    .ci { stroke: #333; stroke-width: 1.5; }
+    text { font-family: sans-serif; font-size: 11px; fill: #222; }
+    .caption { font-size: 11px; }
+  </style>
+  <text x="410" y="24" text-anchor="middle" font-weight="bold">Confirmatory Δ̄ (No-Sharing-clean − ESL)</text>
+  <line class="axis" x1="280" y1="48" x2="280" y2="292"/>
+  <line class="axis" x1="120" y1="292" x2="780" y2="292"/>
+  <text x="280" y="308" text-anchor="middle">0</text>
+  <rect class="bar" x="280" y="62" width="157.6" height="12"/>
+  <line class="ci" x1="432.4" y1="68" x2="442.8" y2="68"/>
+  <text x="8" y="72">J=30, mode X (H1)</text>
+  <rect class="bar" x="280" y="102" width="488.4" height="12"/>
+  <line class="ci" x1="759.2" y1="108" x2="777.4" y2="108"/>
+  <text x="8" y="112">J=30, mode C (H1)</text>
+  <rect class="bar" x="280" y="142" width="62.8" height="12"/>
+  <line class="ci" x1="339.2" y1="148" x2="346.6" y2="148"/>
+  <text x="8" y="152">J=30 mode X, ramped emissions</text>
+  <rect class="neg" x="273.2" y="182" width="6.8" height="12"/>
+  <line class="ci" x1="271.6" y1="188" x2="275.0" y2="188"/>
+  <text x="8" y="192">J=30 held-out blur+hazard</text>
+  <rect class="neg" x="276.6" y="222" width="3.4" height="12"/>
+  <line class="ci" x1="274.6" y1="228" x2="278.6" y2="228"/>
+  <text x="8" y="232">J=3, mode X</text>
+  <rect class="neg" x="269.0" y="262" width="11" height="12"/>
+  <line class="ci" x1="257.8" y1="268" x2="279.4" y2="268"/>
+  <text x="8" y="272">J=3, mode C</text>
+  <text class="caption" x="410" y="360" text-anchor="middle">Confirmatory evaluation, seeds 1000–1049.</text>
+  <text class="caption" x="410" y="378" text-anchor="middle">Δ̄ = No-Sharing-clean − ESL post-switch pseudo-regret; positive means ESL is lower.</text>
+  <text class="caption" x="410" y="396" text-anchor="middle">This is not the local J=4 deployment.</text>
+</svg>

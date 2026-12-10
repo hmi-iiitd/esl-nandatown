@@ -1,0 +1,3 @@
+# D3 buyer traces with esl_native_selector_config (D4 correct r2). See notes/D4_correct_r2.md and demos/esl_process/results/MANIFESTS.md
+3183c4eb19e83688cbe037ae54f620e43c8c836c7cad37de573c6563efc3afb5  trace_seed0_off.jsonl.gz
+7d86a71cd7cfda67e19ee506748153db59c51371393afea23ba53772fccb1b19  trace_seed0_untested.jsonl.gz

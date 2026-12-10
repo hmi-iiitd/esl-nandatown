@@ -1,0 +1,83 @@
+name: esl_market_smoke_C
+description: ESL market mode C
+seed: 42
+validator: esl_market
+plugin_files:
+  - esl_market_plugins.py
+max_time: 8000
+agents:
+  - name: market
+    role: esl_market
+    config:
+      market_seed: 42
+      T: 4
+      switch_interval: 50
+      switch_hazard: 0.01
+      mode: C
+      n_candidates: 3
+      buyers:
+        - buyer-1
+        - buyer-2
+        - buyer-3
+        - buyer-4
+      sellers:
+        - seller-1
+        - seller-2
+        - seller-3
+  - name: seller-1
+    role: esl_seller
+    config: {market_seed: 42, seller_index: 1}
+  - name: seller-2
+    role: esl_seller
+    config: {market_seed: 42, seller_index: 2}
+  - name: seller-3
+    role: esl_seller
+    config: {market_seed: 42, seller_index: 3}
+  - name: buyer-1
+    role: esl_buyer
+    config:
+      market_seed: 42
+      mode: C
+      learner: ESL
+      lambda: 2
+      K: 3
+      A: 3
+      M: 2
+      gamma: 0.9
+      eta: 0
+  - name: buyer-2
+    role: esl_buyer
+    config:
+      market_seed: 42
+      mode: C
+      learner: ESL
+      lambda: 2
+      K: 3
+      A: 3
+      M: 2
+      gamma: 0.9
+      eta: 0
+  - name: buyer-3
+    role: esl_buyer
+    config:
+      market_seed: 42
+      mode: C
+      learner: ESL
+      lambda: 2
+      K: 3
+      A: 3
+      M: 2
+      gamma: 0.9
+      eta: 0
+  - name: buyer-4
+    role: esl_buyer
+    config:
+      market_seed: 42
+      mode: C
+      learner: ESL
+      lambda: 2
+      K: 3
+      A: 3
+      M: 2
+      gamma: 0.9
+      eta: 0

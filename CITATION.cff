@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: esl-nandatown
+version: 0.1.0
+message: >-
+  Research preview of an Epistemic Social Learning integration for NANDA Town.
+  This software packages an existing evaluation and localhost demonstrations; it
+  is not a new peer-reviewed publication.
+license: Apache-2.0
+type: software
+authors:
+  - name: ESL-NANDA Town integration contributors
+preferred-citation:
+  type: article
+  title: >-
+    Epistemic Social Learning: Latent Behavioral Structure under Endogenous
+    Multi-Agent Interaction
+  authors:
+    - family-names: Shukla
+      given-names: Jainendra
+    - family-names: Jaiswal
+      given-names: Dhruv
+    - family-names: Beniwal
+      given-names: Divyanshi
+    - family-names: Kanjilal
+      given-names: Kiriti
+  identifiers:
+    - type: other
+      value: arXiv:2611.27545
+repository-code: https://github.com/hmi-iiitd/esl-nandatown
